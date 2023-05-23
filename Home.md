@@ -1,7 +1,7 @@
-## Caderno Java Minelli
+# Caderno Java Minelli
 
-`public class Ola{`
-    `public static void main (String[]args){`
-            `Sistema.out.println("Olá mundo");`
-    `}`
-`}`
+public class Ola{
+    public static void main (String[]args){
+            Sistema.out.println("Olá mundo");
+    }
+ }
