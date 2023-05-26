@@ -12,7 +12,7 @@
 # Main.kt
 Dia 26/05/23
 
-`fun main() { ´
+`fun main() {´
 
   `println("Olá Mundo")´
 
