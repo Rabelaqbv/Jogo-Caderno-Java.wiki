@@ -18,7 +18,7 @@ Dia 26/05/23
 
   `var nome= "Isabelly"`
 
- ` val nascimento = 2005´
+ ` val nascimento = 2005`
 
  `println(nome)           // exibe o nome´
 
