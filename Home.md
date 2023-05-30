@@ -14,9 +14,9 @@ Dia 26/05/23
 
 `fun main() {`
 
-  `println("Olá Mundo")´
+  `println("Olá Mundo")`
 
-  `var nome= "Isabelly"´
+  `var nome= "Isabelly"`
 
  ` val nascimento = 2005´
 
