@@ -50,3 +50,5 @@ Dia 26/05/23
 ***
 # 3-Olá Mundo Kotlin e Variavéis
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Main.kt
+***
+# 4-Operadores Matemáticos Kotlin
