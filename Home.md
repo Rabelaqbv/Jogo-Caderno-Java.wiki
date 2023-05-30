@@ -53,3 +53,6 @@ https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Main.kt
 ***
 # 4-Operadores Matemáticos Kotlin
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt
+***
+# 5-Condição if else Kotlin
+https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt%205
