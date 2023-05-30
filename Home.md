@@ -20,7 +20,7 @@ Dia 26/05/23
 
  ` val nascimento = 2005´
 
- `println(nome)           // exibe o nome´ 
+ `println(nome)           // exibe o nome´
 
  `println(nascimento)      // exibe o nascimento´
 
