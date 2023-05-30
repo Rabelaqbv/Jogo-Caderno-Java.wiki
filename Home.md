@@ -20,28 +20,28 @@ Dia 26/05/23
 
  ` val nascimento = 2005`
 
- `println(nome)           // exibe o nome´
+ `println(nome)           // exibe o nome`
 
- `println(nascimento)      // exibe o nascimento´
+ `println(nascimento)      // exibe o nascimento`
 
- `val myNum = 5             // Int´
+ `val myNum = 5             // Int`
 
- `val myDoubleNum = 5.99    // Double´
+ `val myDoubleNum = 5.99    // Double`
 
- `val myLetter = 'D'        // Char´
+ `val myLetter = 'D'        // Char`
 
- `val myBoolean = true      // Boolean´
+ `val myBoolean = true      // Boolean`
 
- `val C = "Olá"       // String´
+ `val C = "Olá"       // String`
 
-`println (myNum)´
+`println (myNum)`
 
-`println (myDoubleNum)´
+`println (myDoubleNum)`
 
-`println (myLetter)´
+`println (myLetter)`
 
-`println (myBoolean)´
+`println (myBoolean)`
 
-`println (myBoolean)´
+`println (myBoolean)`
 
-`}´
+`}`
