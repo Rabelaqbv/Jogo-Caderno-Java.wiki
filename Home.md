@@ -61,3 +61,4 @@ https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt%205
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classek.kt
 ***
 # 7 - Classes em java
+https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classej.java.java
