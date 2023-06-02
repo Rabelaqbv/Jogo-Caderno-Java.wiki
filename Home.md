@@ -57,8 +57,11 @@ https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt
 # 5-Condição if else Kotlin
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt%205
 ***
-# 6 - Classes em kotlin
+# 6-Classes em kotlin
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classek.kt
 ***
-# 7 - Classes em java
+# 7-Classes em java
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classej.java.java
+***
+# 8-Metodo Java
+https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Metodojava
