@@ -67,3 +67,5 @@ https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classej.java.java
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Metodojava
 # 9-Variaveis booleana kotlin
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/variaveisbooleana.kt
+# 10-Funções kotlin
+https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/funcoeskotlin.kt
