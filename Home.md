@@ -49,23 +49,34 @@
 `}`
 ***
 # 3-Olá Mundo Kotlin e Variavéis
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Main.kt
 ***
 # 4-Operadores Matemáticos Kotlin
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt
 ***
 # 5-Condição if else Kotlin
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/main.kt%205
 ***
 # 6-Classes em kotlin
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classek.kt
 ***
 # 7-Classes em java
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/classej.java.java
 ***
 # 8-Metodo Java
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/Metodojava
 # 9-Variaveis booleana kotlin
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/variaveisbooleana.kt
 # 10-Funções kotlin
+
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/funcoeskotlin.kt
+# 11-Funções kotlin (passando parâmetros e retornado)
+
+https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/funcoes3k.kt
