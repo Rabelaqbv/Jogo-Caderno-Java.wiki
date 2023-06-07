@@ -77,6 +77,6 @@ https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/variaveisbooleana.kt
 # 10-Funções kotlin
 
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/funcoeskotlin.kt
-# 11-Funções kotlin (passando parâmetros e retornado)
+# 11-Funções kotlin (passando parâmetros e retornando)
 
 https://github.com/Rabelaqbv/Jogo-Caderno-Java/blob/main/funcoes3k.kt
